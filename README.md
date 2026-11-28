@@ -21,3 +21,10 @@ Sube el contenido de esta carpeta a tu repositorio frontend, incluyendo src, pub
 ## Límites
 
 La compra registra una orden Pendiente sin cobro real. No hay envío de correo ni recuperación de contraseña. Los artículos del blog y las regiones y comunas son estáticos.
+
+## Repositorios públicos
+
+- Frontend: https://github.com/ro25-wq/TechStore-frontend
+- Backend: https://github.com/ro25-wq/TechStore-backend
+
+Documentación local actualizada el 28/11/2026; los documentos modificados después de la publicación deben sincronizarse con GitHub.
