@@ -1,0 +1,23 @@
+# TechStore frontend
+
+Interfaz React para DSY1104 Evaluación Parcial 3. Integrantes: Rosa Medina, Luna Bustamante, Andrea Huenumilla y Thiara Rojas.
+
+## Ejecutar
+
+1. Extrae el ZIP y abre PowerShell dentro de TechStore-frontend, donde está package.json.
+2. Instala Node.js 22.12 o superior y ejecuta `npm ci`.
+3. Copia la configuración: `Copy-Item .env.example .env`.
+4. Inicia el backend del ZIP TechStore-backend. La dirección predeterminada de la API es http://localhost:8080/api/v1.
+5. Ejecuta `npm run dev -- --port 5173 --strictPort` y abre http://localhost:5173. Mantén abierta la terminal.
+
+Pruebas: `npm run build`, `npm run lint` y `npm test` (requiere Chrome). Las pruebas de interfaz simulan la API. El 24/11/2026 pasaron los 16 casos vigentes.
+
+El JWT y el perfil usan sessionStorage; el carrito usa localStorage. Los productos, usuarios y órdenes se consultan en el backend. Las cuentas demo son admin@duoc.cl, vendedor@duoc.cl y cliente@gmail.com; su contraseña es la definida en DEMO_PASSWORD al crear la base por primera vez.
+
+## Publicar el código
+
+Sube el contenido de esta carpeta a tu repositorio frontend, incluyendo src, public, package.json y package-lock.json. No subas el archivo ZIP como reemplazo del código. .env.example es una guía pública; .env y node_modules no se publican. El repositorio backend se crea por separado.
+
+## Límites
+
+La compra registra una orden Pendiente sin cobro real. No hay envío de correo ni recuperación de contraseña. Los artículos del blog y las regiones y comunas son estáticos.
