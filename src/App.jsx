@@ -17,6 +17,7 @@ import Carrito from './components/pages/Carrito'
 import Checkout from './components/pages/Checkout'
 import CompraExitosa from './components/pages/CompraExitosa'
 import PagoError from './components/pages/PagoError'
+import HistorialCompras from './components/pages/HistorialCompras'
 
 import Dashboard from './components/pages/admin/Dashboard'
 import OrdenesAdmin from './components/pages/admin/OrdenesAdmin'
@@ -50,6 +51,7 @@ export default function App() {
         <Route path="/checkout" element={<Checkout />} />
         <Route path="/compra-exitosa/:id" element={<CompraExitosa />} />
         <Route path="/pago-error" element={<PagoError />} />
+        <Route path="/mis-compras" element={<HistorialCompras />} />
       </Route>
 
       {/* RUTAS DE ADMINISTRACIÓN */}

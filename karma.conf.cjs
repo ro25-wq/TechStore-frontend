@@ -10,6 +10,11 @@ module.exports = function (config) {
       module: {
         rules: [
           {
+            resourceQuery: /coverage-baseline/,
+            enforce: 'post',
+            use: require.resolve('./src/test/coverage-baseline.cjs'),
+          },
+          {
             test: /\.jsx?$/,
             exclude: /node_modules/,
             use: {
@@ -33,7 +38,8 @@ module.exports = function (config) {
     reporters: ['spec', 'coverage'],
     coverageReporter: {
       dir: 'coverage',
-      reporters: [{ type: 'html' }, { type: 'text-summary' }],
+      check: { global: { statements: 60, branches: 60, functions: 60, lines: 60 } },
+      reporters: [{ type: 'html' }, { type: 'json' }, { type: 'text-summary' }],
     },
     browsers: ['ChromeHeadless'],
     singleRun: true,

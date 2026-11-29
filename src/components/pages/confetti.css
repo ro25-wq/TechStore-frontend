@@ -1,0 +1,23 @@
+.compra-exitosa-hero { position: relative; }
+.compra-confetti {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.compra-confetti i {
+  position: absolute;
+  top: 0;
+  width: 8px;
+  height: 11px;
+  opacity: 0;
+  animation: techstore-confetti 1.5s ease-out;
+}
+@keyframes techstore-confetti {
+  0% { opacity: 1; transform: translateY(-10px) rotate(0); }
+  100% { opacity: 0; transform: translateY(200px) rotate(420deg); }
+}
+@media (prefers-reduced-motion: reduce), print {
+  .compra-confetti { display: none; }
+}
