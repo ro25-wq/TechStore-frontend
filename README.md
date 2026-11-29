@@ -10,7 +10,7 @@ Interfaz React para DSY1104 Evaluación Parcial 3. Integrantes: Rosa Medina, Lun
 4. Inicia el backend del ZIP TechStore-backend. La dirección predeterminada de la API es http://localhost:8080/api/v1.
 5. Ejecuta `npm run dev -- --port 5173 --strictPort` y abre http://localhost:5173. Mantén abierta la terminal.
 
-Pruebas: `npm run build`, `npm run lint` y `npm test` (requiere Chrome). Las pruebas de interfaz simulan la API. El 24/11/2026 pasaron los 16 casos vigentes.
+Pruebas: `npm run build`, `npm run lint` y `npm test` (requiere Chrome). Las pruebas de interfaz simulan la API. El 29/11/2026 pasaron 50 casos.
 
 El JWT y el perfil usan sessionStorage; el carrito usa localStorage. Los productos, usuarios y órdenes se consultan en el backend. Las cuentas demo son admin@duoc.cl, vendedor@duoc.cl y cliente@gmail.com; su contraseña es la definida en DEMO_PASSWORD al crear la base por primera vez.
 
@@ -28,3 +28,8 @@ La compra registra una orden Pendiente sin cobro real. No hay envío de correo n
 - Backend: https://github.com/ro25-wq/TechStore-backend
 
 Documentación local actualizada el 28/11/2026; los documentos modificados después de la publicación deben sincronizarse con GitHub.
+
+## Revisión integrada 3.3
+
+Mis compras está disponible para clientes. Dashboard incluye gráficos Chart.js para administradores. La compra tiene confirmación con confeti y recuperación del formulario ante fallo; revisar historial antes de reenviar.
+Pruebas del 29/11/2026: 50 frontend y 8 backend correctas. Esta copia local incorpora cambios posteriores a la publicación previa en GitHub y debe sincronizarse. El contrato REST mantiene 17 operaciones.
