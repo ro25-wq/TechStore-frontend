@@ -33,3 +33,10 @@ Código 3.3 publicado y verificado en GitHub el 29/11/2026. El paquete final inc
 
 Mis compras está disponible para clientes. Dashboard incluye gráficos Chart.js para administradores. La compra tiene confirmación con confeti y recuperación del formulario ante fallo; revisar historial antes de reenviar.
 Pruebas del 29/11/2026: 50 frontend y 8 backend correctas. El código de esta revisión está publicado y verificado en GitHub. El contrato REST mantiene 17 operaciones.
+
+
+## Entrega con backend organizado por capas
+
+[Descargar paquete actualizado](<TechStore Entrega Final backend organizado.zip>)
+
+El paquete conserva los anexos 2, 3 y 4 y separa los proyectos en carpetas. El backend usa controllers, services, repositories y entities, junto con config, exceptions y bootstrap. Verificación del 03/12/2026: lint y build correctos, 50 pruebas frontend y 8 backend aprobadas; integración HTTP y MySQL comprobados. Las pruebas de escritura usan H2.
